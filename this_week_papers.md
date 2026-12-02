@@ -6,6 +6,30 @@ permalink: /this_week_papers/
 
 
 
+### Wed - 12/02/26
+
+#### Loop quantum gravity related papers
+
+#### **Title:
+          Probing the semiclassical regime of spinfoams: a numerical study of SU(2) BF theory**
+ - **Authors:** Pietro Dona, Athanasios Kogios
+ - **Subjects:** Subjects:
+General Relativity and Quantum Cosmology (gr-qc); High Energy Physics - Theory (hep-th)
+ - **Arxiv link:** [https://arxiv.org/abs/](https://arxiv.org/abs/)
+ - **Abstract**
+ Spinfoam amplitudes are intended to provide a path-integral description of transitions between loop quantum gravity states. We use numerical methods to explore the regime of classical behavior in four-dimensional $\SU(2)$ BF theory. We consider symmetric triangulations made of 4--simplices glued around a common triangle. For each configuration, we fix a coherent boundary state. This state describes the boundary of a classical Euclidean Regge geometry with a prescribed deficit angle. We compute the amplitudes with graphical recoupling methods and numerical vertex evaluations performed with \texttt{sl2cfoam-next}. We then compare the amplitude-weighted expectation values of bulk spins and internal intertwiners with their classical references. We also compute their relative dispersions. We define as classical the regime where the expectation values match the geometric ones and the dispersions are small. We study how the agreement with the classical reference depends on the deficit angle, the spin scale, and the size of the triangulation. This dependence highlights the interplay between intertwiner dynamics and phase cancellations in extended spinfoam amplitudes. 
+
+#### Spin foam related papers
+
+#### **Title:
+          Probing the semiclassical regime of spinfoams: a numerical study of SU(2) BF theory**
+ - **Authors:** Pietro Dona, Athanasios Kogios
+ - **Subjects:** Subjects:
+General Relativity and Quantum Cosmology (gr-qc); High Energy Physics - Theory (hep-th)
+ - **Arxiv link:** [https://arxiv.org/abs/](https://arxiv.org/abs/)
+ - **Abstract**
+ Spinfoam amplitudes are intended to provide a path-integral description of transitions between loop quantum gravity states. We use numerical methods to explore the regime of classical behavior in four-dimensional $\SU(2)$ BF theory. We consider symmetric triangulations made of 4--simplices glued around a common triangle. For each configuration, we fix a coherent boundary state. This state describes the boundary of a classical Euclidean Regge geometry with a prescribed deficit angle. We compute the amplitudes with graphical recoupling methods and numerical vertex evaluations performed with \texttt{sl2cfoam-next}. We then compare the amplitude-weighted expectation values of bulk spins and internal intertwiners with their classical references. We also compute their relative dispersions. We define as classical the regime where the expectation values match the geometric ones and the dispersions are small. We study how the agreement with the classical reference depends on the deficit angle, the spin scale, and the size of the triangulation. This dependence highlights the interplay between intertwiner dynamics and phase cancellations in extended spinfoam amplitudes. 
+
 ### Tue - 12/01/26
 
 #### Loop quantum gravity related papers

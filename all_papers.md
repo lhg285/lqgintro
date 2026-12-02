@@ -10,6 +10,9 @@ permalink: /all_papers/
 
 
 1. [[]](https://arxiv.org/abs/) - *Title:
+          Probing the semiclassical regime of spinfoams: a numerical study of SU(2) BF theory* - Pietro Dona, Athanasios Kogios
+
+1. [[]](https://arxiv.org/abs/) - *Title:
           Quantum black hole evaporation from thin shell collapse: a complete effective picture* - Michał Bobula, Francesco Fazzini
 
 1. [[]](https://arxiv.org/abs/) - *Title:
