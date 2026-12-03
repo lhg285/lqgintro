@@ -6,6 +6,25 @@ permalink: /this_week_papers/
 
 
 
+### Thu - 12/03/26
+
+#### Loop quantum gravity related papers
+
+There is no new related paper today 
+
+#### Spin foam related papers
+
+There is no new related paper today 
+
+
+
+#### Other related papers
+
+1. [[]](https://arxiv.org/abs/) - *Title:
+          Penrose Limit and the Stability of Lovelock Black Holes* - Radouane Gannouji, Javiera Riffo Valdés, Marcelo Rozas-Rojas, Lilianne Tapia Pérez
+
+
+
 ### Wed - 12/02/26
 
 #### Loop quantum gravity related papers
