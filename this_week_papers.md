@@ -6,6 +6,32 @@ permalink: /this_week_papers/
 
 
 
+### Fri - 12/04/26
+
+#### Loop quantum gravity related papers
+
+There is no new related paper today 
+
+#### Spin foam related papers
+
+#### **Title:
+          Worldsheet TFTs Near Spacetime Singularities**
+ - **Authors:** Yaron Oz, Yoav Zigdon
+ - **Subjects:** Subjects:
+High Energy Physics - Theory (hep-th); General Relativity and Quantum Cosmology (gr-qc); Mathematical Physics (math-ph)
+ - **Arxiv link:** [https://arxiv.org/abs/](https://arxiv.org/abs/)
+ - **Abstract**
+ Many exact string backgrounds described by gauged WZW models have spacetime singularities that arise when the gauge fields are eliminated at loci where their mass matrix degenerates. Keeping the gauge fields, we give a consistent description of the stabilizer degrees of freedom at the singular locus. When the degeneracy is caused by an unbroken gauge symmetry $K$, the action restricted to fluctuations along $K$ is exactly that of a $K/K$ gauged WZW model, whose term linear in the fluctuation is a BF theory of rank $\dim K$. This restriction is a consistent classical truncation: every solution of the $K/K$ model solves the full gauged WZW equations. The BF coupling persists in the full fluctuation expansion. The number of independent zero modes of the mass matrix can exceed $\dim K$: the additional, accidental zero modes require null directions transverse to the gauged algebra, can be chiral and need not have BF form. These results extend to all anomaly-free asymmetric gaugings for which the invariant form is nondegenerate on the gauged algebra and on the stabilizer, including axial ones and the Nappi--Witten CFT. We also relate the degeneracy to poles and curvature singularities of the target space. 
+
+
+
+#### Other related papers
+
+1. [[]](https://arxiv.org/abs/) - *Title:
+          Non-Lorentzian Regimes in the AdS/CFT Correspondence* - Stefano Baiguera, Troels Harmark, Yang Lei, Dawid Maskalaniec, Ziqi Yan
+
+
+
 ### Thu - 12/03/26
 
 #### Loop quantum gravity related papers
