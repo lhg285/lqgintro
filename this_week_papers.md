@@ -6,6 +6,16 @@ permalink: /this_week_papers/
 
 
 
+### Thu - 12/10/26
+
+#### Loop quantum gravity related papers
+
+There is no new related paper today 
+
+#### Spin foam related papers
+
+There is no new related paper today 
+
 ### Wed - 12/09/26
 
 #### Loop quantum gravity related papers
