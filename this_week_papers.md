@@ -6,6 +6,23 @@ permalink: /this_week_papers/
 
 
 
+### Fri - 12/11/26
+
+#### Loop quantum gravity related papers
+
+#### **Title:
+          Quantum geometry as its own coarse graining: a reduced LQG cosmological model**
+ - **Authors:** Renata Ferrero, Muxin Han, Hongguang Liu
+ - **Subjects:** Subjects:
+General Relativity and Quantum Cosmology (gr-qc); High Energy Physics - Theory (hep-th)
+ - **Arxiv link:** [https://arxiv.org/abs/](https://arxiv.org/abs/)
+ - **Abstract**
+ In quantum gravity there is no background metric to give the renormalization group scale a physical meaning. We propose to define the scale, and the ordering of fluctuations relative to it, from physical geometric observables. We implement this in a homogeneous cosmological model with dust as a physical clock, motivated by reduced loop quantum gravity: the scale is set by the physical volume of the universe, and fluctuations are ordered by their frequency in dust time. The flow acts on an effective Hamiltonian, which fixes how momentum and velocity are related; this relation changes with scale. We let the normalization of the canonical variables run and absorb the leading derivative corrections into the Hamiltonian by a field redefinition. Even a quadratic Hamiltonian then acquires a nonlinear dependence on the momentum. In the simplest nonlinear truncation, an interacting saddle separates trajectories that run in the infrared toward the Gaussian fixed point from those that end at a second, infrared attractive interacting fixed point. On the boundary where the quadratic kinetic term vanishes there is a further fixed point, at which the Lagrangian scales non-analytically in the velocity. Interacting fixed points persist when the truncation is extended up to degree sixteen, and their kinetic profiles change only slowly with the order. The fixed points and critical exponents depend on the number of cells into which the scale-setting rule divides the universe, which stays fixed along the flow. We determine how they scale when the cells are few or many. 
+
+#### Spin foam related papers
+
+There is no new related paper today 
+
 ### Thu - 12/10/26
 
 #### Loop quantum gravity related papers

@@ -10,6 +10,9 @@ permalink: /all_papers/
 
 
 1. [[]](https://arxiv.org/abs/) - *Title:
+          Quantum geometry as its own coarse graining: a reduced LQG cosmological model* - Renata Ferrero, Muxin Han, Hongguang Liu
+
+1. [[]](https://arxiv.org/abs/) - *Title:
           Probing the semiclassical regime of spinfoams: a numerical study of SU(2) BF theory* - Pietro Dona, Athanasios Kogios
 
 1. [[]](https://arxiv.org/abs/) - *Title:
